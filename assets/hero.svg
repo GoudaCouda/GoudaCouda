@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="250" viewBox="0 0 860 250" role="img" aria-label="Austin Boos — Applied AI &amp; Agentic Systems Builder">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0f17"/>
+      <stop offset="55%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <radialGradient id="glowAmber" cx="85%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#d97757" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#d97757" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowCyan" cx="12%" cy="88%" r="45%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d97757"/>
+      <stop offset="50%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card frame -->
+  <rect x="1" y="1" width="858" height="248" rx="14" fill="url(#bg)" stroke="#1f2937" stroke-width="1.5"/>
+  <rect x="1" y="1" width="858" height="248" rx="14" fill="url(#glowAmber)"/>
+  <rect x="1" y="1" width="858" height="248" rx="14" fill="url(#glowCyan)"/>
+
+  <!-- Top terminal chrome -->
+  <rect x="1" y="1" width="858" height="36" rx="14" fill="#0d1320"/>
+  <rect x="1" y="23" width="858" height="14" fill="#0d1320"/>
+  <line x1="1" y1="37" x2="859" y2="37" stroke="#1f2937" stroke-width="1"/>
+
+  <!-- Window dots -->
+  <circle cx="22" cy="19" r="5" fill="#ef4444" opacity="0.85"/>
+  <circle cx="38" cy="19" r="5" fill="#f59e0b" opacity="0.85"/>
+  <circle cx="54" cy="19" r="5" fill="#10b981" opacity="0.85"/>
+
+  <!-- Terminal title -->
+  <text x="74" y="23" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">austin@goudacouda: ~/applied-ai</text>
+
+  <!-- Live status pill -->
+  <rect x="650" y="9" width="192" height="20" rx="10" fill="#10b981" fill-opacity="0.12" stroke="#10b981" stroke-opacity="0.45" stroke-width="1"/>
+  <circle cx="665" cy="19" r="3.5" fill="#10b981">
+    <animate attributeName="opacity" values="1;0.25;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="675" y="22.5" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="600">BUILDING AGENTS &amp; EVALS</text>
+
+  <!-- Left column: Name & Tagline -->
+  <text x="30" y="74" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800" letter-spacing="-0.5">Austin Boos</text>
+  <text x="208" y="74" fill="#d97757" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="600">@GoudaCouda</text>
+  <rect x="30" y="84" width="120" height="3" rx="1.5" fill="url(#accentBar)"/>
+
+  <text x="30" y="109" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Obsessed with AI systems — shipping autonomous agents, MCP servers,</text>
+  <text x="30" y="128" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">multimodal eval harnesses, and fast developer tools.</text>
+
+  <!-- Prompt & Telemetry block -->
+  <rect x="30" y="144" width="800" height="86" rx="9" fill="#090d14" stroke="#1e293b" stroke-width="1"/>
+  <text x="46" y="166" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.8" font-weight="700">$</text>
+  <text x="60" y="166" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.8">./telemetry --focus</text>
+  <rect x="201" y="155" width="7" height="13" fill="#d97757">
+    <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Key-value lines -->
+  <text x="46" y="188" fill="#f59e0b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.3" font-weight="700">AGENTS</text>
+  <text x="116" y="188" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.3">MCP Servers · Agent Skills · Multimodal Vision Loops · Blind Evals</text>
+
+  <text x="46" y="205" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.3" font-weight="700">SYSTEMS</text>
+  <text x="116" y="205" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.3">Python · Rust · TypeScript · Java · WebAssembly · SSE Protocol Proxies</text>
+
+  <text x="46" y="222" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.3" font-weight="700">SIDEQUEST</text>
+  <text x="116" y="222" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.3">Automotive CAN Bus Reverse Engineering · Linux USB HID · Live Browser Demos</text>
+</svg>

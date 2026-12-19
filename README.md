@@ -1,59 +1,64 @@
 <div align="center">
 
-# Austin Boos
+<img src="./assets/hero.svg" alt="Austin Boos — Applied AI & Agentic Systems Builder" width="100%" />
 
-**Software Developer & Applied AI Builder**  
-Building agent harnesses, MCP servers, evaluation frameworks, and legacy-modernization engines.
+<br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-austinboos-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/austinboos)
-[![Live Demo](https://img.shields.io/badge/Live%20WASM%20Demo-CobolScope-10B981?style=flat-square&logo=webassembly&logoColor=white)](https://goudacouda.github.io/cobolscope/)
-[![Email](https://img.shields.io/badge/Email-Austinboos05%40gmail.com-1F2937?style=flat-square&logo=gmail&logoColor=white)](mailto:Austinboos05@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-austinboos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/austinboos)
+&nbsp;
+[![Live WASM Demo](https://img.shields.io/badge/Live%20WASM%20Demo-CobolScope-10B981?style=for-the-badge&logo=webassembly&logoColor=white)](https://goudacouda.github.io/cobolscope/)
+&nbsp;
+[![Email](https://img.shields.io/badge/Email-Austinboos05%40gmail.com-d97757?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Austinboos05@gmail.com)
 
 </div>
 
 ---
 
-### What I Build
+### Selected Builds
 
-I work at the intersection of **agentic AI systems**, **developer tooling**, and **low-level / legacy infrastructure** — from connecting AI agents to enterprise state mainframes over standard FTP to writing native Rust COBOL parsers that run inside browser WebAssembly.
-
-```mermaid
-flowchart LR
-    subgraph AGENTS["Agentic Systems & MCP"]
-        A1["mainframe-llm-wiki<br/>stdio MCP · 30k pages"]
-        A2["xray-reviewal<br/>16-bit Vision Agent · Evals"]
-        A3["agy2api & antigravity-metrics<br/>SSE Proxy · Token Telemetry"]
-    end
-    subgraph SYSTEMS["Compilers, WASM & Reverse Engineering"]
-        S1["cobolscope + cobol-rs<br/>Rust Engine · Live WASM Portal"]
-        S2["Gen5w-Ioniq6-CAN-Data<br/>Automotive CAN Bus RE"]
-        S3["Android-DuckyIDE<br/>Linux HID Kernel Orchestration"]
-    end
-```
+<table>
+  <tr>
+    <td width="50%" align="center" style="border:none; padding:4px;">
+      <a href="https://github.com/GoudaCouda/xray-reviewal">
+        <img src="./assets/card-xray.svg" alt="X-Ray Review Harness" width="100%" />
+      </a>
+    </td>
+    <td width="50%" align="center" style="border:none; padding:4px;">
+      <a href="https://github.com/GoudaCouda/agy2api">
+        <img src="./assets/card-agy2api.svg" alt="agy2api" width="100%" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" style="border:none; padding:4px;">
+      <a href="https://github.com/GoudaCouda/antigravity-metrics">
+        <img src="./assets/card-metrics.svg" alt="antigravity-metrics" width="100%" />
+      </a>
+    </td>
+    <td width="50%" align="center" style="border:none; padding:4px;">
+      <a href="https://github.com/GoudaCouda/cobolscope">
+        <img src="./assets/card-cobolscope.svg" alt="CobolScope" width="100%" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" style="border:none; padding:4px;">
+      <a href="https://github.com/GoudaCouda/mainframe-llm-wiki">
+        <img src="./assets/card-wiki.svg" alt="30k-Page Docs MCP Server" width="100%" />
+      </a>
+    </td>
+    <td width="50%" align="center" style="border:none; padding:4px;">
+      <a href="https://github.com/GoudaCouda/Gen5w-Ioniq6-CAN-Data">
+        <img src="./assets/card-can.svg" alt="Ioniq 6 CAN Bus RE" width="100%" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 ---
 
-### Featured Projects
+### What I Obsess Over
 
-| Project | What It Does | Stack |
-| :--- | :--- | :--- |
-| **[mainframe-llm-wiki](https://github.com/GoudaCouda/mainframe-llm-wiki)** | Zero-dependency **stdio MCP server** + SQLite FTS5 (BM25) + 30,089 LLM-summarized hierarchical TOC nodes indexing **54+ official mainframe manuals (~30,000 pages)** for Claude Code, Cursor & Antigravity. | `Python` `MCP` `SQLite FTS5` `BM25` |
-| **[xray-reviewal](https://github.com/GoudaCouda/xray-reviewal)** | Iterative **16-bit DICOM multimodal vision-agent harness** & reusable Agent Skill with live contrast/clipping telemetry, parallel blind dual-reader verification, and VetXRay / LIDC-IDRI blind benchmark evaluation. | `Python` `OpenAI API` `PyDICOM` `OpenCV` |
-| **[cobolscope](https://github.com/GoudaCouda/cobolscope)** · *([Live WASM Demo](https://goudacouda.github.io/cobolscope/))* | Native **Rust COBOL engine** ([`cobol-rs`](https://github.com/GoudaCouda/cobol-rs)) + TypeScript/CodeMirror 6 portal turning COBOL, copybooks & JCL into interactive call graphs, control-flow charts, and exact byte-offset memory dictionaries — verified against **NIST COBOL-85** & **GnuCOBOL**. | `Rust` `TypeScript` `WASM` `Vite` |
-| **[agy2api](https://github.com/GoudaCouda/agy2api)** | Bidirectional LLM protocol translation proxy with chunk-safe **SSE streaming**, automated tool-call schema repair, and an interactive model-manager TUI. | `Python` `HTTP/SSE` `OpenAI & Gemini APIs` |
-| **[antigravity-metrics](https://github.com/GoudaCouda/antigravity-metrics)** | Real-time token telemetry, prompt cache hit-rate analytics, and multi-model cost attribution for AI coding agents. | `Python` `CLI/TUI` `Telemetry` |
-| **[Gen5w-Ioniq6-CAN-Data](https://github.com/GoudaCouda/Gen5w-Ioniq6-CAN-Data)** | Reverse-engineered internal CAN bus codes from Hyundai Ioniq 6 Gen5W automotive firmware. | `Python` `CAN Bus` `Reverse Engineering` |
-
----
-
-### Currently Working On
-
-- **Enterprise Mainframe Agents:** Connecting standard coding-agent harnesses to legacy state mainframe documentation and artifacts over standard FTP at the NJ Division of Revenue.
-- **Agent Evaluation & Tooling:** Building reproducible blind benchmarks, multimodal inspection tools, and MCP servers that solve real-world retrieval and verification bottlenecks.
-- **Legacy Modernization:** Expanding `cobol-rs` and `cobolscope` for fast, offline, browser-runnable static analysis.
-
----
-
-<div align="center">
-<sub>Python · TypeScript · Rust · Java · SQL · Bash · C/C++ · MCP · Agent Skills · LLM Evals · WebAssembly · Linux</sub>
-</div>
+- **Agent Harnesses & Tool Design:** Giving models real leverage — 16-bit medical image inspection tools, non-SERP deep-web excavation (Wayback Machine, certificate logs, metadata), and zero-dependency MCP servers.
+- **Evaluation & Reliability:** Moving past vibes with blind dual-reader verification, source-provenance grading, and reproducible benchmark harnesses.
+- **Zero-Friction Demos:** Shipping fast, self-contained tools (like native Rust compiled to browser WebAssembly) that anyone can test in two seconds without spinning up a backend.
