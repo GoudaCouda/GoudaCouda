@@ -14,13 +14,13 @@
 
 ---
 
-### Selected Work
+### Projects
 
 <table>
   <tr>
     <td valign="top" width="50%">
       <strong><a href="https://github.com/GoudaCouda/xray-reviewal">xray-reviewal</a></strong>
-      <p>An AI agent toolkit for reading raw medical X-rays without losing image detail. Instead of feeding models compressed screenshots, it lets them zoom, adjust contrast windows, take measurements, and run blind second-opinion checks.</p>
+      <p>An AI agent toolkit that lets vision models actively manipulate raw medical X-rays — zooming into regions, adjusting contrast windows, taking measurements, and running blind second-opinion checks instead of looking at one static image.</p>
       <samp>Python · OpenAI API · PyDICOM · OpenCV</samp>
     </td>
     <td valign="top" width="50%">
@@ -36,9 +36,9 @@
       <samp>Python · OpenAI &amp; Gemini APIs</samp>
     </td>
     <td valign="top" width="50%">
-      <strong><a href="https://github.com/GoudaCouda/antigravity-metrics">antigravity-metrics</a></strong>
-      <p>Tracks token usage, prompt cache hit rates, and real dollar costs across AI coding sessions so you can actually see where your context and spend go.</p>
-      <samp>Python · CLI</samp>
+      <strong>agy-session-grader</strong>
+      <p>A coaching and grading skill for AI coding sessions. Reviews conversation transcripts with an LLM judge, grades how effectively you direct agents, and highlights concrete ways to improve your workflow.</p>
+      <samp>Python · SQLite · LLM-as-a-Judge</samp>
     </td>
   </tr>
 </table>
@@ -48,6 +48,7 @@
 <br/>
 
 - **[mainframe-llm-wiki](https://github.com/GoudaCouda/mainframe-llm-wiki)** — Offline search engine and MCP server covering 54 official IBM/COBOL manuals (~30,000 pages) so coding agents like Claude Code and Cursor can look up exact syntax and error codes locally.
-- **Autonomous Deep-Web Research Harness** *(private)* — Research agent built to find deleted, archived, or unindexed information that normal web-search agents miss — pulling from the Wayback Machine, certificate logs, public registries, and file metadata.
+- **[antigravity-metrics](https://github.com/GoudaCouda/antigravity-metrics)** — Quick CLI skill for checking token usage, prompt cache hit rates, and estimated session cost in Antigravity.
+- **Autonomous Deep-Web Research Harness** — Research agent built to find deleted, archived, or unindexed information that normal web-search agents miss — pulling from the Wayback Machine, certificate logs, public registries, and file metadata.
 
 </details>
