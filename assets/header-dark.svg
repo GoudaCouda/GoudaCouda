@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="170" viewBox="0 0 840 170" role="img" aria-label="Austin Boos — GoudaCouda">
+  <style>
+    .bg { fill: #0d1117; }
+    .name { fill: #e6edf3; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 32px; font-weight: 700; letter-spacing: -0.6px; }
+    .handle { fill: #58a6ff; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13.5px; font-weight: 600; }
+    .sub { fill: #8b949e; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 13.5px; }
+    .key { fill: #58a6ff; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12.8px; font-weight: 600; }
+    .val { fill: #c9d1d9; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12.8px; }
+    .rule { stroke: #21262d; stroke-width: 1; }
+  </style>
+
+  <rect class="bg" width="840" height="170"/>
+
+  <!-- Left: Clean typographic identity -->
+  <text x="16" y="64" class="name">Austin Boos</text>
+  <text x="16" y="88" class="handle">@GoudaCouda</text>
+  <text x="16" y="114" class="sub">Software Developer · New Jersey</text>
+
+  <!-- Minimal palette swatches -->
+  <rect x="16" y="134" width="20" height="6" rx="1.5" fill="#e6edf3"/>
+  <rect x="41" y="134" width="20" height="6" rx="1.5" fill="#58a6ff"/>
+  <rect x="66" y="134" width="20" height="6" rx="1.5" fill="#3fb950"/>
+  <rect x="91" y="134" width="20" height="6" rx="1.5" fill="#8b949e"/>
+  <rect x="116" y="134" width="20" height="6" rx="1.5" fill="#30363d"/>
+
+  <!-- Vertical divider -->
+  <line x1="274" y1="26" x2="274" y2="146" class="rule"/>
+
+  <!-- Right: Crisp monospace metadata -->
+  <text x="304" y="54" class="key">focus</text>
+  <text x="400" y="54" class="val">AI agents, eval harnesses &amp; developer tooling</text>
+
+  <text x="304" y="82" class="key">building</text>
+  <text x="400" y="82" class="val">autonomous agents, multimodal tooling &amp; MCP servers</text>
+
+  <text x="304" y="110" class="key">languages</text>
+  <text x="400" y="110" class="val">Python · Rust · TypeScript · Java · SQL</text>
+
+  <text x="304" y="138" class="key">contact</text>
+  <text x="400" y="138" class="val">Austinboos05@gmail.com</text>
+</svg>
